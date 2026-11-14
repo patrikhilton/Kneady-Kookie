@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu &amp; Order – KneadyKookie</title>
+  <link rel="icon" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav">
+      <a href="index.html" class="brand">KneadyKookie</a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu &amp; Order</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1 class="page-title">Menu &amp; Order</h1>
+    <p class="page-intro">
+      Add the cookies you'd like to your basket, then send your order with your pickup date.
+      I'll confirm it and send you a secure SumUp payment link – or you can pay at pickup.
+    </p>
+
+    <div class="filters">
+      <button class="active" data-filter="all">All</button>
+      <button data-filter="boxes">Boxes</button>
+      <button data-filter="classics">Classics</button>
+      <button data-filter="seasonal">Seasonal</button>
+    </div>
+
+    <!--
+      HOW TO ADD OR CHANGE A PRODUCT
+      1. Copy one <article> block below.
+      2. Give it a unique data-id (no spaces), e.g. data-id="choc-chip".
+      3. Set data-name (shown in the basket and order email) and data-price (use a dot: 3.50).
+         The price on the card is filled in automatically from data-price.
+      4. Change data-category to: boxes, classics or seasonal.
+      5. Change the photo, name and text.
+      Sold out: add "sold-out" to the class. The Add button is then disabled.
+      Mixed box: data-flavours="yes" makes the "Which flavours?" box appear in the order form.
+    -->
+    <div class="product-grid">
+
+      <article class="product-card" data-category="boxes"
+               data-id="mixed-box-6" data-name="Mixed Box of 6" data-price="0.00" data-flavours="yes">
+        <div class="photo">🍪</div> <!-- swap for: <img src="images/mixed-box.jpg" alt="Mixed box"> -->
+        <div class="body">
+          <span class="tag">Box</span>
+          <h3>Mixed Box of 6</h3>
+          <p>Six cookies, your choice of flavours. Tell me which ones in the order form.</p>
+          <div class="bottom">
+            <span class="price">€ 0,00</span>
+            <div class="qty-control"></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="boxes"
+               data-id="party-box-12" data-name="Party Box of 12" data-price="0.00" data-flavours="yes">
+        <div class="photo">🎁</div>
+        <div class="body">
+          <span class="tag">Box</span>
+          <h3>Party Box of 12</h3>
+          <p>A dozen cookies for sharing. Great for birthdays and office treats.</p>
+          <div class="bottom">
+            <span class="price">€ 0,00</span>
+            <div class="qty-control"></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="classics"
+               data-id="flavour-1" data-name="Flavour name 1" data-price="0.00">
+        <div class="photo">🍫</div>
+        <div class="body">
+          <span class="tag">Classic</span>
+          <h3><span class="placeholder">Flavour name</span></h3>
+          <p>Short description of the flavour – what makes it curious?</p>
+          <div class="bottom">
+            <span class="price">€ 0,00</span>
+            <div class="qty-control"></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="classics"
+               data-id="flavour-2" data-name="Flavour name 2" data-price="0.00">
+        <div class="photo">🥜</div>
+        <div class="body">
+          <span class="tag">Classic</span>
+          <h3><span class="placeholder">Flavour name</span></h3>
+          <p>Short description of the flavour – what makes it curious?</p>
+          <div class="bottom">
+            <span class="price">€ 0,00</span>
+            <div class="qty-control"></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card sold-out" data-category="seasonal"
+               data-id="winter-special" data-name="Winter Special" data-price="0.00">
+        <div class="photo">🎄</div>
+        <div class="body">
+          <span class="tag">Seasonal</span>
+          <h3>Winter Special</h3>
+          <p>Example of a sold-out item. Remove "sold-out" from the class to make it orderable again.</p>
+          <div class="bottom">
+            <span class="price">€ 0,00</span>
+            <div class="qty-control"></div>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <section class="info-box">
+      <h2>Good to know before you order</h2>
+      <ul>
+        <li>Please order at least <span class="placeholder">2 days</span> before pickup.</li>
+        <li>Pickup at <span class="placeholder">location / area</span>, <span class="placeholder">days and times</span>.</li>
+        <li>Allergens: see the <a href="about.html#faq">FAQ</a>, or message me if you're unsure.</li>
+        <li>Large or custom orders? <a href="mailto:hello@example.com">Email me</a> or DM on Instagram.</li>
+      </ul>
+    </section>
+
+    <!-- ===================== BASKET + ORDER FORM ===================== -->
+    <section class="checkout" id="checkout" aria-labelledby="checkout-title">
+      <h2 id="checkout-title">🧺 Your order</h2>
+
+      <p class="basket-empty">Your basket is empty. Tap <strong>Add</strong> on any cookie above to start your order.</p>
+
+      <div class="basket-filled" hidden>
+        <ul class="basket-list"></ul>
+        <p class="basket-total">Total <span class="total-amount">€ 0,00</span></p>
+
+        <form id="order-form" novalidate>
+          <div class="form-grid">
+            <label>Your name*
+              <input type="text" name="name" autocomplete="name" required>
+            </label>
+            <label>Phone (WhatsApp is fine)*
+              <input type="tel" name="phone" autocomplete="tel" required>
+            </label>
+            <label class="span-2">Email*
+              <input type="email" name="email" autocomplete="email" required>
+            </label>
+            <label>Pickup date*
+              <input type="date" name="pickup_date" required>
+            </label>
+            <label>Preferred pickup time
+              <select name="pickup_time">
+                <option>Morning</option>
+                <option>Afternoon</option>
+                <option>Evening</option>
+                <option>Flexible</option>
+              </select>
+            </label>
+            <label class="span-2 flavours-field" hidden>Which flavours would you like in your box?*
+              <textarea name="flavours" rows="2" placeholder="e.g. 2 × chocolate chip, 2 × peanut butter, 2 × surprise me"></textarea>
+            </label>
+            <fieldset class="span-2">
+              <legend>How would you like to pay?*</legend>
+              <label class="radio"><input type="radio" name="payment" value="SumUp link in advance" checked> Online – send me a SumUp payment link</label>
+              <label class="radio"><input type="radio" name="payment" value="Pay at pickup"> At pickup (cash or card)</label>
+            </fieldset>
+            <label class="span-2">Anything else? (allergies, message for a gift…)
+              <textarea name="notes" rows="2"></textarea>
+            </label>
+            <label class="span-2 radio">
+              <input type="checkbox" name="privacy" value="accepted" required>
+              <span>I agree that my details are used to handle this order (see <a href="legal.html">Privacy</a>).*</span>
+            </label>
+            <!-- Spam trap: real people never see or fill this field -->
+            <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          </div>
+
+          <p class="form-error" role="alert" hidden></p>
+          <button type="submit" class="btn submit-btn">Send order</button>
+          <p class="form-note">Sending your order doesn't charge you anything. I'll confirm availability first.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Sticky basket bar (shows once something is in the basket) -->
+  <a href="#checkout" class="basket-bar" hidden>
+    <span>🧺 <span class="bar-count">0 items</span> · <span class="bar-total">€ 0,00</span></span>
+    <span class="bar-cta">View order →</span>
+  </a>
+
+  <footer class="site-footer">
+    © <span class="year"></span> KneadyKookie ·
+    <a href="legal.html">Impressum &amp; Privacy</a>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

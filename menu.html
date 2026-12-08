@@ -49,15 +49,16 @@
       Sold out: add "sold-out" to the class. The Add button is then disabled.
       Mixed box: data-flavours="yes" makes the "Which flavours?" box appear in the order form.
     -->
-    <div class="product-grid">
+        <div class="product-grid">
 
+      <!-- ===== BOXES ===== -->
       <article class="product-card" data-category="boxes"
-               data-id="mixed-box-6" data-name="Mixed Box of 6" data-price="0.00" data-flavours="yes">
-        <div class="photo">🍪</div> <!-- swap for: <img src="images/mixed-box.jpg" alt="Mixed box"> -->
+               data-id="box-4" data-name="Box of 4 – Single Flavour" data-price="12.00" data-flavours="yes">
+        <div class="photo">🍪</div>
         <div class="body">
           <span class="tag">Box</span>
-          <h3>Mixed Box of 6</h3>
-          <p>Six cookies, your choice of flavours. Tell me which ones in the order form.</p>
+          <h3>Box of 4 – Single Flavour</h3>
+          <p>Found your favourite? Enjoy four freshly baked cookies of the same flavour. Perfect for a little self-indulgence!</p>
           <div class="bottom">
             <span class="price">€ 0,00</span>
             <div class="qty-control"></div>
@@ -66,12 +67,41 @@
       </article>
 
       <article class="product-card" data-category="boxes"
-               data-id="party-box-12" data-name="Party Box of 12" data-price="0.00" data-flavours="yes">
+               data-id="box-8" data-name="Box of 8 – Duo Flavours" data-price="23.00" data-flavours="yes">
         <div class="photo">🎁</div>
         <div class="body">
           <span class="tag">Box</span>
-          <h3>Party Box of 12</h3>
-          <p>A dozen cookies for sharing. Great for birthdays and office treats.</p>
+          <h3>Box of 8 – Duo Flavours</h3>
+          <p>Can't decide on just one flavour? Pick two of your favourites and enjoy four cookies of each. Double the flavour, double the happiness!</p>
+          <div class="bottom">
+            <span class="price">€ 0,00</span>
+            <div class="qty-control"></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="boxes"
+               data-id="box-12" data-name="Box of 12 – Trio Flavours" data-price="33.00" data-flavours="yes">
+        <div class="photo">📦</div>
+        <div class="body">
+          <span class="tag">Box</span>
+          <h3>Box of 12 – Trio Flavours</h3>
+          <p>The ultimate cookie experience! Choose three different flavours and enjoy four cookies of each. Perfect for sharing, gifting or keeping all to yourself.</p>
+          <div class="bottom">
+            <span class="price">€ 0,00</span>
+            <div class="qty-control"></div>
+          </div>
+        </div>
+      </article>
+
+      <!-- ===== CLASSICS (single cookies) ===== -->
+      <article class="product-card" data-category="classics"
+               data-id="the-chookie" data-name="The Chookie (single)" data-price="3.50">
+        <div class="photo">🥨</div>
+        <div class="body">
+          <span class="tag">Classic</span>
+          <h3>The Chookie</h3>
+          <p>Salted caramel, dark chocolate &amp; pretzel.</p>
           <div class="bottom">
             <span class="price">€ 0,00</span>
             <div class="qty-control"></div>
@@ -80,12 +110,12 @@
       </article>
 
       <article class="product-card" data-category="classics"
-               data-id="flavour-1" data-name="Flavour name 1" data-price="0.00">
-        <div class="photo">🍫</div>
+               data-id="the-meowcademia" data-name="The Meowcademia (single)" data-price="3.50">
+        <div class="photo">🍯</div>
         <div class="body">
           <span class="tag">Classic</span>
-          <h3><span class="placeholder">Flavour name</span></h3>
-          <p>Short description of the flavour – what makes it curious?</p>
+          <h3>The Meowcademia</h3>
+          <p>Honey &amp; macadamia white chocolate.</p>
           <div class="bottom">
             <span class="price">€ 0,00</span>
             <div class="qty-control"></div>
@@ -93,13 +123,14 @@
         </div>
       </article>
 
-      <article class="product-card" data-category="classics"
-               data-id="flavour-2" data-name="Flavour name 2" data-price="0.00">
-        <div class="photo">🥜</div>
+      <!-- ===== SEASONAL (single cookies) ===== -->
+      <article class="product-card" data-category="seasonal"
+               data-id="the-black-furrest" data-name="The Black Furrest (single)" data-price="3.50">
+        <div class="photo">🍒</div>
         <div class="body">
-          <span class="tag">Classic</span>
-          <h3><span class="placeholder">Flavour name</span></h3>
-          <p>Short description of the flavour – what makes it curious?</p>
+          <span class="tag">December Special</span>
+          <h3>The Black Furrest</h3>
+          <p>A Black Forest cake inspired cookie: rich chocolate dough, tangy dried sour cherries and chunks of dark and white chocolate. Limited time only – get your paws on it before it's gone!</p>
           <div class="bottom">
             <span class="price">€ 0,00</span>
             <div class="qty-control"></div>
@@ -107,13 +138,13 @@
         </div>
       </article>
 
-      <article class="product-card sold-out" data-category="seasonal"
-               data-id="winter-special" data-name="Winter Special" data-price="0.00">
-        <div class="photo">🎄</div>
+      <article class="product-card" data-category="seasonal"
+               data-id="the-santa-paws" data-name="The Santa Paws (single)" data-price="3.50">
+        <div class="photo">🎅</div>
         <div class="body">
-          <span class="tag">Seasonal</span>
-          <h3>Winter Special</h3>
-          <p>Example of a sold-out item. Remove "sold-out" from the class to make it orderable again.</p>
+          <span class="tag">Christmas Special</span>
+          <h3>The Santa Paws</h3>
+          <p>Gingerbread cookie with milk chocolate.</p>
           <div class="bottom">
             <span class="price">€ 0,00</span>
             <div class="qty-control"></div>
@@ -126,14 +157,15 @@
     <section class="info-box">
       <h2>Good to know before you order</h2>
       <ul>
-        <li>Please order at least <span class="placeholder">2 days</span> before pickup.</li>
-        <li>Pickup at <span class="placeholder">location / area</span>, <span class="placeholder">days and times</span>.</li>
+        <li>Everything is baked fresh to order – please order at least <span class="placeholder">2 days</span> before pickup.</li>
+        <li>Pickup on Saturdays, Sundays and public holidays around Alexanderplatz, Berlin. We'll arrange the exact time and meeting point after confirming your order.</li>
+        <li>Shipping within Germany via DHL is possible at extra cost – just mention it in the order form.</li>
+        <li>Orders can't be changed or cancelled once confirmed, so please double-check before sending.</li>
         <li>Allergens: see the <a href="about.html#faq">FAQ</a>, or message me if you're unsure.</li>
         <li>Large or custom orders? <a href="mailto:hello@example.com">Email me</a> or DM on Instagram.</li>
       </ul>
     </section>
 
-    <!-- ===================== BASKET + ORDER FORM ===================== -->
     <section class="checkout" id="checkout" aria-labelledby="checkout-title">
       <h2 id="checkout-title">🧺 Your order</h2>
 
@@ -166,7 +198,7 @@
               </select>
             </label>
             <label class="span-2 flavours-field" hidden>Which flavours would you like in your box?*
-              <textarea name="flavours" rows="2" placeholder="e.g. 2 × chocolate chip, 2 × peanut butter, 2 × surprise me"></textarea>
+              <textarea name="flavours" rows="2" placeholder="e.g. Box of 8: The Chookie + The Black Furrest"></textarea>
             </label>
             <fieldset class="span-2">
               <legend>How would you like to pay?*</legend>
